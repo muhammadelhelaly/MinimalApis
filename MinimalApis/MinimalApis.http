@@ -1,0 +1,11 @@
+@MinimalApis_HostAddress = https://localhost:7270
+
+GET {{MinimalApis_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{MinimalApis_HostAddress}}/
+Accept: application/json
+
+###
